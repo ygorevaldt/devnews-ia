@@ -13,6 +13,7 @@ O devnews-ia é uma implementação do [TabNews](https://www.tabnews.com.br) par
 - TypeScript em modo `strict`
 - ESLint (`eslint-config-next` com Core Web Vitals, TypeScript e `eslint-config-prettier`)
 - Prettier
+- Husky e `lint-staged` (hook de `pre-commit` que executa ESLint e Prettier nos arquivos em stage)
 - npm como gerenciador de pacotes
 
 As versões e os scripts disponíveis estão em `package.json`.
@@ -28,7 +29,7 @@ As versões e os scripts disponíveis estão em `package.json`.
 ## Comandos
 
 ```bash
-npm install          # instala as dependências
+npm install          # instala as dependências e configura os hooks do Husky (via prepare)
 npm run dev          # inicia o servidor de desenvolvimento
 npm run build        # gera o build de produção
 npm run start        # serve o build de produção
