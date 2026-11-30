@@ -4,7 +4,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "DevNews IA",
-  description: "Implementação do TabNews para o curso.dev utilizando agentes de IA",
+  description:
+    "Implementação do TabNews para o curso.dev utilizando agentes de IA",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
