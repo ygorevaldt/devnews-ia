@@ -14,6 +14,7 @@ O devnews-ia é uma implementação do [TabNews](https://www.tabnews.com.br) par
 - ESLint (`eslint-config-next` com Core Web Vitals, TypeScript e `eslint-config-prettier`)
 - Prettier
 - Husky e `lint-staged` (hook de `pre-commit` que executa ESLint e Prettier nos arquivos em stage)
+- GitHub Actions (`.github/workflows/lint.yml`): em cada pull request, executa `npm run lint` e `npm run format:check`
 - npm como gerenciador de pacotes
 
 As versões e os scripts disponíveis estão em `package.json`.
